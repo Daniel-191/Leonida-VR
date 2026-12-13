@@ -2,7 +2,7 @@
   <img src="docs/branding/leonida-vr-icon.png" width="112" height="112" alt="">
 </p>
 
-<h1 align="center">Leonida VR</h1>
+<h1 align="center">Leonida VR</h1> 
 
 <p align="center"><strong>Head-tracked LarpCity free roam for the Oculus Rift S.</strong></p>
 
